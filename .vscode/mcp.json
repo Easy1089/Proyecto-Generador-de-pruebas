@@ -1,0 +1,10 @@
+{
+  "servers": {
+    "generador-pruebas": {
+      "type": "stdio",
+      "command": "python",
+      "args": ["-m", "generador.mcp_server"],
+      "env": { "PYTHONPATH": "${workspaceFolder}/src" }
+    }
+  }
+}

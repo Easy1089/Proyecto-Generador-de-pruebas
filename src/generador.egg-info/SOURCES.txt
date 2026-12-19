@@ -1,0 +1,16 @@
+README.md
+pyproject.toml
+src/generador/__init__.py
+src/generador/agente.py
+src/generador/cli.py
+src/generador/llm.py
+src/generador/mcp_server.py
+src/generador/runner.py
+src/generador.egg-info/PKG-INFO
+src/generador.egg-info/SOURCES.txt
+src/generador.egg-info/dependency_links.txt
+src/generador.egg-info/top_level.txt
+tests/test_agente.py
+tests/test_es_primo.py
+tests/test_llm.py
+tests/test_runner.py
